@@ -5,7 +5,7 @@ Agents for Humans · Good Neighbor Agents track
 
 **Live demo:** [neighborops-ai.vercel.app](https://neighborops-ai.vercel.app/) · **Video:** [3:58 hackathon demo](https://youtu.be/rRHNVxvuPsQ) · **API:** [neighborops-backend.vercel.app/api/health](https://neighborops-backend.vercel.app/api/health) · **Source:** [GitHub](https://github.com/kmt9967/neighborops-ai)
 
-**Hackathon submission (Devpost):** [devpost.com/software/neighborops-ai](https://devpost.com/software/neighborops-ai) · **Author:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/) · **Team:** Talal Khawaja, Umer Anis, Aqeela Urooj, Safa Kamran
+**Hackathon submission (Devpost):** [devpost.com/software/neighborops-ai](https://devpost.com/software/neighborops-ai) · **Profile:** [Talal Khawaja on LinkedIn](https://www.linkedin.com/in/talalkhawaja/) · **Team:** Talal Khawaja, Umer Anis, Aqeela Urooj, Safa Kamran
 
 > Automate routine coordination. Escalate judgment.
 
